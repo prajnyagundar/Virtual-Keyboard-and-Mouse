@@ -1,0 +1,47 @@
+@startuml Virtual_Keyboard_System
+!theme plain
+title Virtual Keyboard System Use Case Diagram
+
+actor "User" as U
+actor "Hand Tracker" as HT
+actor "Database Manager" as DM
+
+rectangle "Virtual Keyboard System" {
+    usecase "Initialize Camera" as UC1
+    usecase "Track Hand Gestures" as UC2
+    usecase "Detect Finger Position" as UC3
+    usecase "Process Key Press" as UC4
+    usecase "Display Virtual Keyboard" as UC5
+    usecase "Type Characters" as UC6
+    usecase "Use Backspace" as UC7
+    usecase "Clear Text" as UC8
+    usecase "Add Space" as UC9
+    usecase "Show/Hide Keyboard" as UC10
+    usecase "Exit Keyboard" as UC11
+    usecase "Record Keystrokes" as UC12
+    usecase "Save Typed Text" as UC13
+    usecase "Word Prediction" as UC14
+    usecase "Adjust Sensitivity" as UC15
+    usecase "Change Theme" as UC16
+}
+
+U --> UC1
+U --> UC10
+U --> UC11
+HT --> UC2
+HT --> UC3
+UC2 --> UC4
+UC3 --> UC4
+UC4 --> UC6
+UC4 --> UC7
+UC4 --> UC8
+UC4 --> UC9
+UC1 --> UC5
+UC4 --> UC12
+UC12 --> UC13
+UC4 --> UC14
+UC15 --> UC4
+UC16 --> UC5
+DM --> UC12
+DM --> UC13
+@enduml 

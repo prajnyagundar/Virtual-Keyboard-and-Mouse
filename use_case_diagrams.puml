@@ -1,0 +1,377 @@
+@startuml Virtual_Interaction_Suite_Main
+!theme plain
+title Virtual Interaction Suite - Main System Use Case Diagram
+
+actor "User" as U
+actor "System Administrator" as SA
+actor "Security System" as SS
+
+rectangle "Virtual Interaction Suite" {
+    usecase "Access Home Page" as UC1
+    usecase "Register Account" as UC2
+    usecase "Login to System" as UC3
+    usecase "Access Dashboard" as UC4
+    usecase "Logout" as UC5
+    usecase "Exit Application" as UC6
+    usecase "Manage User Accounts" as UC7
+    usecase "Monitor Security Events" as UC8
+    usecase "View System Statistics" as UC9
+}
+
+U --> UC1
+U --> UC2
+U --> UC3
+U --> UC4
+U --> UC5
+U --> UC6
+SA --> UC7
+SA --> UC8
+SA --> UC9
+SS --> UC8
+@enduml
+
+@startuml Authentication_System
+!theme plain
+title Authentication System Use Case Diagram
+
+actor "User" as U
+actor "Security Manager" as SM
+
+rectangle "Authentication System" {
+    usecase "Enter Username" as UC1
+    usecase "Enter Password" as UC2
+    usecase "Validate Credentials" as UC3
+    usecase "Create New Account" as UC4
+    usecase "Validate Password Strength" as UC5
+    usecase "Hash Password" as UC6
+    usecase "Check Account Lockout" as UC7
+    usecase "Record Failed Attempts" as UC8
+    usecase "Lock Account" as UC9
+    usecase "Create Session" as UC10
+    usecase "Log Security Event" as UC11
+}
+
+U --> UC1
+U --> UC2
+U --> UC4
+UC1 --> UC3
+UC2 --> UC3
+UC3 --> UC7
+UC3 --> UC8
+UC3 --> UC9
+UC3 --> UC10
+UC4 --> UC5
+UC5 --> UC6
+SM --> UC11
+UC7 --> UC11
+UC8 --> UC11
+UC9 --> UC11
+UC10 --> UC11
+@enduml
+
+@startuml Dashboard_System
+!theme plain
+title Dashboard System Use Case Diagram
+
+actor "Authenticated User" as AU
+actor "Session Manager" as SM
+
+rectangle "Dashboard System" {
+    usecase "View User Statistics" as UC1
+    usecase "Start Virtual Keyboard" as UC2
+    usecase "Start Virtual Mouse" as UC3
+    usecase "Access Settings" as UC4
+    usecase "View Session Timer" as UC5
+    usecase "Access Security Monitor" as UC6
+    usecase "View Help Information" as UC7
+    usecase "Refresh Dashboard" as UC8
+    usecase "Start User Session" as UC9
+    usecase "End User Session" as UC10
+    usecase "Track Real-time Statistics" as UC11
+}
+
+AU --> UC1
+AU --> UC2
+AU --> UC3
+AU --> UC4
+AU --> UC5
+AU --> UC6
+AU --> UC7
+AU --> UC8
+SM --> UC9
+SM --> UC10
+SM --> UC11
+@enduml
+
+@startuml Virtual_Keyboard_System
+!theme plain
+title Virtual Keyboard System Use Case Diagram
+
+actor "User" as U
+actor "Hand Tracker" as HT
+actor "Database Manager" as DM
+
+rectangle "Virtual Keyboard System" {
+    usecase "Initialize Camera" as UC1
+    usecase "Track Hand Gestures" as UC2
+    usecase "Detect Finger Position" as UC3
+    usecase "Process Key Press" as UC4
+    usecase "Display Virtual Keyboard" as UC5
+    usecase "Type Characters" as UC6
+    usecase "Use Backspace" as UC7
+    usecase "Clear Text" as UC8
+    usecase "Add Space" as UC9
+    usecase "Show/Hide Keyboard" as UC10
+    usecase "Exit Keyboard" as UC11
+    usecase "Record Keystrokes" as UC12
+    usecase "Save Typed Text" as UC13
+    usecase "Word Prediction" as UC14
+    usecase "Adjust Sensitivity" as UC15
+    usecase "Change Theme" as UC16
+}
+
+U --> UC1
+U --> UC10
+U --> UC11
+HT --> UC2
+HT --> UC3
+UC2 --> UC4
+UC3 --> UC4
+UC4 --> UC6
+UC4 --> UC7
+UC4 --> UC8
+UC4 --> UC9
+UC1 --> UC5
+UC4 --> UC12
+UC12 --> UC13
+UC4 --> UC14
+UC15 --> UC4
+UC16 --> UC5
+DM --> UC12
+DM --> UC13
+@enduml
+
+@startuml Virtual_Mouse_System
+!theme plain
+title Virtual Mouse System Use Case Diagram
+
+actor "User" as U
+actor "Hand Tracker" as HT
+actor "System Controller" as SC
+actor "Database Manager" as DM
+
+rectangle "Virtual Mouse System" {
+    usecase "Initialize Camera" as UC1
+    usecase "Track Hand Movement" as UC2
+    usecase "Detect Finger Positions" as UC3
+    usecase "Move Cursor" as UC4
+    usecase "Perform Left Click" as UC5
+    usecase "Perform Right Click" as UC6
+    usecase "Scroll Up" as UC7
+    usecase "Scroll Down" as UC8
+    usecase "Display Cursor Overlay" as UC9
+    usecase "Show Gesture Feedback" as UC10
+    usecase "Record Click Events" as UC11
+    usecase "Adjust Sensitivity" as UC12
+    usecase "Exit Mouse Control" as UC13
+}
+
+U --> UC1
+U --> UC13
+HT --> UC2
+HT --> UC3
+UC2 --> UC4
+UC3 --> UC5
+UC3 --> UC6
+UC3 --> UC7
+UC3 --> UC8
+UC1 --> UC9
+UC5 --> UC10
+UC6 --> UC10
+UC7 --> UC10
+UC8 --> UC10
+UC5 --> UC11
+UC6 --> UC11
+UC7 --> UC11
+UC8 --> UC11
+UC12 --> UC4
+SC --> UC4
+SC --> UC5
+SC --> UC6
+SC --> UC7
+SC --> UC8
+DM --> UC11
+@enduml
+
+@startuml Settings_Management_System
+!theme plain
+title Settings Management System Use Case Diagram
+
+actor "User" as U
+actor "Settings Manager" as SM
+
+rectangle "Settings Management System" {
+    usecase "Access Settings Panel" as UC1
+    usecase "Configure Keyboard Settings" as UC2
+    usecase "Configure Mouse Settings" as UC3
+    usecase "Configure Gesture Settings" as UC4
+    usecase "Configure UI Settings" as UC5
+    usecase "Configure Accessibility Settings" as UC6
+    usecase "Configure Performance Settings" as UC7
+    usecase "Save Settings" as UC8
+    usecase "Load Settings" as UC9
+    usecase "Reset to Defaults" as UC10
+    usecase "Export Settings" as UC11
+    usecase "Import Settings" as UC12
+}
+
+U --> UC1
+UC1 --> UC2
+UC1 --> UC3
+UC1 --> UC4
+UC1 --> UC5
+UC1 --> UC6
+UC1 --> UC7
+UC2 --> UC8
+UC3 --> UC8
+UC4 --> UC8
+UC5 --> UC8
+UC6 --> UC8
+UC7 --> UC8
+UC1 --> UC9
+UC1 --> UC10
+UC1 --> UC11
+UC1 --> UC12
+SM --> UC8
+SM --> UC9
+@enduml
+
+@startuml Security_System
+!theme plain
+title Security System Use Case Diagram
+
+actor "Security Manager" as SM
+actor "User" as U
+actor "System" as S
+
+rectangle "Security System" {
+    usecase "Validate Username" as UC1
+    usecase "Validate Password Strength" as UC2
+    usecase "Hash Password" as UC3
+    usecase "Verify Password" as UC4
+    usecase "Check Login Attempts" as UC5
+    usecase "Record Failed Attempt" as UC6
+    usecase "Lock Account" as UC7
+    usecase "Unlock Account" as UC8
+    usecase "Create Session Token" as UC9
+    usecase "Validate Session" as UC10
+    usecase "Log Security Event" as UC11
+    usecase "Monitor Security Events" as UC12
+    usecase "Sanitize Input" as UC13
+    usecase "Generate Salt" as UC14
+}
+
+U --> UC1
+U --> UC2
+SM --> UC3
+SM --> UC4
+SM --> UC5
+SM --> UC6
+SM --> UC7
+SM --> UC8
+SM --> UC9
+SM --> UC10
+SM --> UC11
+SM --> UC12
+SM --> UC13
+SM --> UC14
+S --> UC11
+@enduml
+
+@startuml Database_Management_System
+!theme plain
+title Database Management System Use Case Diagram
+
+actor "Database Manager" as DM
+actor "User" as U
+actor "System" as S
+
+rectangle "Database Management System" {
+    usecase "Initialize Database" as UC1
+    usecase "Create User Account" as UC2
+    usecase "Authenticate User" as UC3
+    usecase "Start User Session" as UC4
+    usecase "End User Session" as UC5
+    usecase "Record Keystroke" as UC6
+    usecase "Record Click Event" as UC7
+    usecase "Get User Statistics" as UC8
+    usecase "Save User Settings" as UC9
+    usecase "Load User Settings" as UC10
+    usecase "Log Security Event" as UC11
+    usecase "Backup Database" as UC12
+    usecase "Restore Database" as UC13
+}
+
+DM --> UC1
+DM --> UC2
+DM --> UC3
+DM --> UC4
+DM --> UC5
+DM --> UC6
+DM --> UC7
+DM --> UC8
+DM --> UC9
+DM --> UC10
+DM --> UC11
+DM --> UC12
+DM --> UC13
+U --> UC2
+U --> UC3
+S --> UC6
+S --> UC7
+S --> UC11
+@enduml
+
+@startuml Gesture_Recognition_System
+!theme plain
+title Gesture Recognition System Use Case Diagram
+
+actor "Hand Tracker" as HT
+actor "Gesture Recognizer" as GR
+actor "System" as S
+
+rectangle "Gesture Recognition System" {
+    usecase "Initialize Hand Detection" as UC1
+    usecase "Process Video Frame" as UC2
+    usecase "Detect Hand Landmarks" as UC3
+    usecase "Track Hand Movement" as UC4
+    usecase "Recognize Gestures" as UC5
+    usecase "Calculate Finger Positions" as UC6
+    usecase "Detect Finger Touching" as UC7
+    usecase "Map Gestures to Actions" as UC8
+    usecase "Provide Visual Feedback" as UC9
+    usecase "Smooth Gesture Data" as UC10
+    usecase "Store Gesture History" as UC11
+    usecase "Update Gesture Confidence" as UC12
+}
+
+HT --> UC1
+HT --> UC2
+HT --> UC3
+HT --> UC4
+GR --> UC5
+GR --> UC6
+GR --> UC7
+GR --> UC8
+GR --> UC9
+GR --> UC10
+GR --> UC11
+GR --> UC12
+S --> UC8
+UC2 --> UC3
+UC3 --> UC4
+UC4 --> UC5
+UC5 --> UC6
+UC6 --> UC7
+UC7 --> UC8
+@enduml 

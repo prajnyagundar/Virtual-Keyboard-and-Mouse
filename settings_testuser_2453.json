@@ -1,0 +1,20 @@
+{
+    "theme": "dark",
+    "keyboard": {
+        "sensitivity": 0.05,
+        "click_delay": 0.3,
+        "show_predictions": true,
+        "auto_save": true
+    },
+    "mouse": {
+        "sensitivity": 1.0,
+        "smoothing": 0.5,
+        "click_delay": 0.5,
+        "scroll_sensitivity": 300
+    },
+    "ui": {
+        "window_size": "fullscreen",
+        "show_fps": false,
+        "animations": true
+    }
+}

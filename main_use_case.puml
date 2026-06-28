@@ -1,0 +1,31 @@
+@startuml Virtual_Interaction_Suite_Main
+!theme plain
+title Virtual Interaction Suite - Main System Use Case Diagram
+
+actor "User" as U
+actor "System Administrator" as SA
+actor "Security System" as SS
+
+rectangle "Virtual Interaction Suite" {
+    usecase "Access Home Page" as UC1
+    usecase "Register Account" as UC2
+    usecase "Login to System" as UC3
+    usecase "Access Dashboard" as UC4
+    usecase "Logout" as UC5
+    usecase "Exit Application" as UC6
+    usecase "Manage User Accounts" as UC7
+    usecase "Monitor Security Events" as UC8
+    usecase "View System Statistics" as UC9
+}
+
+U --> UC1
+U --> UC2
+U --> UC3
+U --> UC4
+U --> UC5
+U --> UC6
+SA --> UC7
+SA --> UC8
+SA --> UC9
+SS --> UC8
+@enduml 

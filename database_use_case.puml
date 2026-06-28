@@ -1,0 +1,43 @@
+@startuml Database_Management_System
+!theme plain
+title Database Management System Use Case Diagram
+
+actor "Database Manager" as DM
+actor "User" as U
+actor "System" as S
+
+rectangle "Database Management System" {
+    usecase "Initialize Database" as UC1
+    usecase "Create User Account" as UC2
+    usecase "Authenticate User" as UC3
+    usecase "Start User Session" as UC4
+    usecase "End User Session" as UC5
+    usecase "Record Keystroke" as UC6
+    usecase "Record Click Event" as UC7
+    usecase "Get User Statistics" as UC8
+    usecase "Save User Settings" as UC9
+    usecase "Load User Settings" as UC10
+    usecase "Log Security Event" as UC11
+    usecase "Backup Database" as UC12
+    usecase "Restore Database" as UC13
+}
+
+DM --> UC1
+DM --> UC2
+DM --> UC3
+DM --> UC4
+DM --> UC5
+DM --> UC6
+DM --> UC7
+DM --> UC8
+DM --> UC9
+DM --> UC10
+DM --> UC11
+DM --> UC12
+DM --> UC13
+U --> UC2
+U --> UC3
+S --> UC6
+S --> UC7
+S --> UC11
+@enduml 

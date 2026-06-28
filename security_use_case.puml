@@ -1,0 +1,41 @@
+@startuml Security_System
+!theme plain
+title Security System Use Case Diagram
+
+actor "Security Manager" as SM
+actor "User" as U
+actor "System" as S
+
+rectangle "Security System" {
+    usecase "Validate Username" as UC1
+    usecase "Validate Password Strength" as UC2
+    usecase "Hash Password" as UC3
+    usecase "Verify Password" as UC4
+    usecase "Check Login Attempts" as UC5
+    usecase "Record Failed Attempt" as UC6
+    usecase "Lock Account" as UC7
+    usecase "Unlock Account" as UC8
+    usecase "Create Session Token" as UC9
+    usecase "Validate Session" as UC10
+    usecase "Log Security Event" as UC11
+    usecase "Monitor Security Events" as UC12
+    usecase "Sanitize Input" as UC13
+    usecase "Generate Salt" as UC14
+}
+
+U --> UC1
+U --> UC2
+SM --> UC3
+SM --> UC4
+SM --> UC5
+SM --> UC6
+SM --> UC7
+SM --> UC8
+SM --> UC9
+SM --> UC10
+SM --> UC11
+SM --> UC12
+SM --> UC13
+SM --> UC14
+S --> UC11
+@enduml 

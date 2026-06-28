@@ -1,0 +1,193 @@
+2025-06-25 10:01:11,655 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: testuser_2453 - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 10:01:11,656 - INFO - SECURITY_EVENT: LOGIN_ERROR - User: testuser_2453 - Details: Authentication error: no such column: password_hash
+2025-06-25 10:01:11,656 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: testuser_2453 - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 10:03:14,441 - INFO - SECURITY_EVENT: LOGIN_ERROR - User: raju - Details: Authentication error: no such column: password_hash
+2025-06-25 10:03:30,936 - INFO - SECURITY_EVENT: LOGIN_ERROR - User: raju - Details: Authentication error: no such column: password_hash
+2025-06-25 10:03:35,951 - INFO - SECURITY_EVENT: LOGIN_ERROR - User: raju - Details: Authentication error: no such column: password_hash
+2025-06-25 10:05:34,446 - INFO - SECURITY_EVENT: LOGIN_ERROR - User: raju - Details: Authentication error: no such column: password_hash
+2025-06-25 10:07:38,312 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: testuser123 - Details: User registered successfully
+2025-06-25 10:07:38,405 - INFO - Session created for user: testuser123
+2025-06-25 10:07:38,406 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: testuser123 - Details: User logged in successfully
+2025-06-25 10:07:38,475 - WARNING - Failed login attempt for user: testuser123
+2025-06-25 10:07:38,479 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: testuser123 - Details: Invalid password
+2025-06-25 10:08:07,260 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: testuser_2817 - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 10:08:07,264 - WARNING - Failed login attempt for user: testuser_2817
+2025-06-25 10:08:07,265 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: testuser_2817 - Details: User not found
+2025-06-25 10:08:07,266 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: testuser_2817 - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 10:09:04,956 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: testuser_2582 - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 10:09:04,964 - INFO - Session created for user: testuser_2582
+2025-06-25 10:09:07,018 - INFO - Session created for user: testuser_2582
+2025-06-25 10:14:08,971 - WARNING - Failed login attempt for user: raju
+2025-06-25 10:14:08,971 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: raju - Details: User not found
+2025-06-25 10:22:49,422 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: ramu - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 10:22:49,644 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: ramu - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 10:23:17,739 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: ramu - Details: User registered successfully
+2025-06-25 10:23:43,985 - WARNING - Failed login attempt for user: ramu
+2025-06-25 10:23:43,997 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: ramu - Details: Invalid password
+2025-06-25 10:23:56,900 - INFO - Session created for user: ramu
+2025-06-25 10:23:56,900 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: ramu - Details: User logged in successfully
+2025-06-25 10:23:59,131 - INFO - Session created for user: ramu
+2025-06-25 11:27:11,227 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: ramuu - Details: Weak password: Password must be at least 8 characters long
+2025-06-25 11:27:27,826 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: ramuu - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 11:27:38,048 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: ramuu - Details: Weak password: Password must contain at least one lowercase letter
+2025-06-25 11:27:46,862 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: ramuu - Details: Weak password: Password must contain at least one special character
+2025-06-25 11:28:07,122 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: ramuu - Details: User registered successfully
+2025-06-25 11:29:54,565 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: veer - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 11:30:06,103 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: veer - Details: User registered successfully
+2025-06-25 11:34:52,454 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: rajya - Details: User registered successfully
+2025-06-25 11:35:17,345 - WARNING - Failed login attempt for user: rajya
+2025-06-25 11:35:17,345 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: rajya - Details: Invalid password
+2025-06-25 11:35:21,492 - WARNING - Failed login attempt for user: rajya
+2025-06-25 11:35:21,502 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: rajya - Details: Invalid password
+2025-06-25 11:35:34,892 - WARNING - Failed login attempt for user: rajya
+2025-06-25 11:35:34,913 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: rajya - Details: Invalid password
+2025-06-25 11:35:35,843 - WARNING - Failed login attempt for user: rajya
+2025-06-25 11:35:35,843 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: rajya - Details: Invalid password
+2025-06-25 11:35:51,297 - INFO - Session created for user: rajya
+2025-06-25 11:35:51,297 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: rajya - Details: User logged in successfully
+2025-06-25 11:35:53,893 - INFO - Session created for user: rajya
+2025-06-25 12:37:28,138 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: shankar - Details: User registered successfully
+2025-06-25 12:37:45,121 - INFO - Session created for user: shankar
+2025-06-25 12:37:45,122 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 12:37:46,879 - INFO - Session created for user: shankar
+2025-06-25 12:39:42,142 - INFO - Session created for user: shankar
+2025-06-25 12:39:42,142 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 12:39:44,252 - INFO - Session created for user: shankar
+2025-06-25 12:57:49,168 - INFO - Session created for user: shankar
+2025-06-25 12:57:49,168 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 12:57:51,256 - INFO - Session created for user: shankar
+2025-06-25 12:59:58,850 - INFO - Session created for user: shankar
+2025-06-25 12:59:58,852 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 13:00:00,579 - INFO - Session created for user: shankar
+2025-06-25 13:02:22,656 - INFO - Session created for user: shankar
+2025-06-25 13:02:22,656 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 13:02:25,063 - INFO - Session created for user: shankar
+2025-06-25 13:08:47,924 - INFO - Session created for user: shankar
+2025-06-25 13:08:47,924 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 13:08:49,513 - INFO - Session created for user: shankar
+2025-06-25 13:10:55,188 - INFO - Session created for user: shankar
+2025-06-25 13:10:55,188 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 13:10:56,670 - INFO - Session created for user: shankar
+2025-06-25 13:12:57,062 - INFO - Session created for user: shankar
+2025-06-25 13:12:57,063 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 13:12:58,558 - INFO - Session created for user: shankar
+2025-06-25 16:20:41,291 - INFO - Session created for user: shankar
+2025-06-25 16:20:41,292 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-25 16:20:44,287 - INFO - Session created for user: shankar
+2025-06-25 16:34:48,171 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: anupama - Details: Weak password: Password must be at least 8 characters long
+2025-06-25 16:35:04,837 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: anupama - Details: Weak password: Password must contain at least one uppercase letter
+2025-06-25 16:35:28,420 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: anupama - Details: User registered successfully
+2025-06-25 16:36:02,525 - WARNING - Failed login attempt for user: anupama
+2025-06-25 16:36:02,535 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: anupama - Details: Invalid password
+2025-06-25 16:36:11,897 - INFO - Session created for user: anupama
+2025-06-25 16:36:11,897 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: anupama - Details: User logged in successfully
+2025-06-25 16:36:13,394 - INFO - Session created for user: anupama
+2025-06-25 23:41:54,079 - WARNING - Failed login attempt for user: rama
+2025-06-25 23:41:54,079 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: rama - Details: User not found
+2025-06-25 23:45:12,416 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: harsha - Details: Weak password: Password must contain at least one special character
+2025-06-25 23:45:55,669 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: harsha - Details: User registered successfully
+2025-06-25 23:46:19,562 - WARNING - Failed login attempt for user: harsha
+2025-06-25 23:46:19,562 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: harsha - Details: Invalid password
+2025-06-25 23:46:24,825 - INFO - Session created for user: harsha
+2025-06-25 23:46:24,825 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: harsha - Details: User logged in successfully
+2025-06-25 23:46:26,772 - INFO - Session created for user: harsha
+2025-06-25 23:49:22,692 - WARNING - Failed login attempt for user: pragnya
+2025-06-25 23:49:22,693 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: pragnya - Details: User not found
+2025-06-25 23:49:54,965 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: pragnya - Details: User registered successfully
+2025-06-25 23:50:05,711 - WARNING - Failed login attempt for user: pragnya
+2025-06-25 23:50:05,711 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: pragnya - Details: Invalid password
+2025-06-25 23:50:17,576 - INFO - Session created for user: pragnya
+2025-06-25 23:50:17,577 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: pragnya - Details: User logged in successfully
+2025-06-25 23:50:19,393 - INFO - Session created for user: pragnya
+2025-06-25 23:53:37,457 - INFO - Session created for user: pragnya
+2025-06-25 23:53:37,457 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: pragnya - Details: User logged in successfully
+2025-06-25 23:53:39,253 - INFO - Session created for user: pragnya
+2025-06-26 19:02:52,277 - INFO - Session created for user: shankar
+2025-06-26 19:02:52,284 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankar - Details: User logged in successfully
+2025-06-26 19:02:54,115 - INFO - Session created for user: shankar
+2025-07-02 18:31:12,094 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: prajnyag - Details: Weak password: Password must be at least 8 characters long
+2025-07-02 18:31:22,333 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: prajnyag - Details: Weak password: Password must contain at least one uppercase letter
+2025-07-02 18:32:06,678 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: prajnyag - Details: Weak password: Password must contain at least one lowercase letter
+2025-07-02 18:32:27,957 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: prajnyag - Details: User registered successfully
+2025-07-02 18:32:57,106 - INFO - Session created for user: prajnyag
+2025-07-02 18:32:57,106 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: prajnyag - Details: User logged in successfully
+2025-07-02 18:33:00,609 - INFO - Session created for user: prajnyag
+2025-07-02 18:43:30,548 - INFO - Session created for user: prajnyag
+2025-07-02 18:43:30,548 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: prajnyag - Details: User logged in successfully
+2025-07-02 18:43:32,620 - INFO - Session created for user: prajnyag
+2025-07-02 18:46:43,117 - WARNING - Failed login attempt for user: Prajnyag
+2025-07-02 18:46:43,117 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: Prajnyag - Details: User not found
+2025-07-02 18:46:54,517 - WARNING - Failed login attempt for user: Prajnyag
+2025-07-02 18:46:54,517 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: Prajnyag - Details: User not found
+2025-07-02 18:47:31,742 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: Prajnya - Details: User registered successfully
+2025-07-02 18:47:53,583 - INFO - Session created for user: Prajnya
+2025-07-02 18:47:53,583 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: Prajnya - Details: User logged in successfully
+2025-07-02 18:47:55,762 - INFO - Session created for user: Prajnya
+2025-07-02 18:57:10,491 - INFO - Session created for user: TestUser
+2025-07-02 18:59:13,498 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: Shivap - Details: User registered successfully
+2025-07-02 18:59:38,207 - WARNING - Failed login attempt for user: shivap
+2025-07-02 18:59:38,207 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: shivap - Details: User not found
+2025-07-02 18:59:45,384 - WARNING - Failed login attempt for user: shivup
+2025-07-02 18:59:45,384 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: shivup - Details: User not found
+2025-07-02 19:00:09,358 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: Shiva - Details: User registered successfully
+2025-07-02 19:00:42,424 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: Shankar - Details: User registered successfully
+2025-07-02 19:00:56,045 - INFO - Session created for user: Shankar
+2025-07-02 19:00:56,046 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: Shankar - Details: User logged in successfully
+2025-07-02 19:00:57,998 - INFO - Session created for user: Shankar
+2025-07-02 19:27:04,783 - INFO - Session created for user: Shankar
+2025-07-02 19:27:04,783 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: Shankar - Details: User logged in successfully
+2025-07-02 19:27:06,597 - INFO - Session created for user: Shankar
+2025-07-02 20:31:08,721 - INFO - Session created for user: Shankar
+2025-07-02 20:31:08,724 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: Shankar - Details: User logged in successfully
+2025-07-02 20:31:10,849 - INFO - Session created for user: Shankar
+2025-07-03 09:12:25,050 - INFO - Session created for user: Shankar
+2025-07-03 09:12:25,052 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: Shankar - Details: User logged in successfully
+2025-07-03 09:12:27,450 - INFO - Session created for user: Shankar
+2025-07-03 11:36:13,587 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: shiv - Details: User registered successfully
+2025-07-03 11:36:46,620 - INFO - Session created for user: shiv
+2025-07-03 11:36:46,621 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shiv - Details: User logged in successfully
+2025-07-03 11:36:48,670 - INFO - Session created for user: shiv
+2025-07-03 11:39:59,972 - INFO - Session created for user: shiv
+2025-07-03 11:39:59,972 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shiv - Details: User logged in successfully
+2025-07-03 11:40:01,793 - INFO - Session created for user: shiv
+2025-07-03 11:44:29,811 - INFO - Session created for user: shiv
+2025-07-03 11:44:29,811 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shiv - Details: User logged in successfully
+2025-07-03 11:44:31,450 - INFO - Session created for user: shiv
+2025-07-03 12:08:29,637 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: aba - Details: Weak password: Password must be at least 8 characters long
+2025-07-03 12:08:48,172 - INFO - SECURITY_EVENT: REGISTRATION_FAILED - User: aba - Details: Weak password: Password must be at least 8 characters long
+2025-07-03 12:09:15,012 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: aba - Details: User registered successfully
+2025-07-03 12:09:31,000 - WARNING - Failed login attempt for user: abc
+2025-07-03 12:09:31,000 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: abc - Details: User not found
+2025-07-03 12:09:43,238 - WARNING - Failed login attempt for user: abc
+2025-07-03 12:09:43,238 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: abc - Details: User not found
+2025-07-03 12:10:05,800 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: shankarb - Details: User registered successfully
+2025-07-03 12:10:32,986 - WARNING - Failed login attempt for user: shankarb
+2025-07-03 12:10:32,988 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: shankarb - Details: Invalid password
+2025-07-03 12:10:36,909 - INFO - Session created for user: shankarb
+2025-07-03 12:10:36,909 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankarb - Details: User logged in successfully
+2025-07-03 12:10:38,724 - INFO - Session created for user: shankarb
+2025-07-03 12:15:39,514 - INFO - Session created for user: shankarb
+2025-07-03 12:15:39,514 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankarb - Details: User logged in successfully
+2025-07-03 12:15:40,889 - INFO - Session created for user: shankarb
+2025-07-03 12:24:19,317 - INFO - Session created for user: shankarb
+2025-07-03 12:24:19,317 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankarb - Details: User logged in successfully
+2025-07-03 12:24:21,181 - INFO - Session created for user: shankarb
+2025-07-03 12:26:39,765 - WARNING - Failed login attempt for user: shankarb
+2025-07-03 12:26:39,776 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: shankarb - Details: Invalid password
+2025-07-03 12:26:50,713 - INFO - Session created for user: shankarb
+2025-07-03 12:26:50,713 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankarb - Details: User logged in successfully
+2025-07-03 12:26:52,377 - INFO - Session created for user: shankarb
+2025-07-03 12:33:48,324 - INFO - Session created for user: TestUser
+2025-07-03 12:36:55,105 - INFO - Session created for user: TestUser
+2025-07-03 12:37:49,300 - INFO - Session created for user: shankarb
+2025-07-03 12:37:49,300 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankarb - Details: User logged in successfully
+2025-07-03 12:37:51,240 - INFO - Session created for user: shankarb
+2025-07-03 12:40:36,768 - WARNING - Failed login attempt for user: shankarb
+2025-07-03 12:40:36,779 - INFO - SECURITY_EVENT: LOGIN_FAILED - User: shankarb - Details: Invalid password
+2025-07-03 12:40:41,643 - INFO - Session created for user: shankarb
+2025-07-03 12:40:41,643 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: shankarb - Details: User logged in successfully
+2025-07-03 12:40:42,929 - INFO - Session created for user: shankarb
+2025-07-21 19:51:24,234 - INFO - SECURITY_EVENT: REGISTRATION_SUCCESS - User: maa - Details: User registered successfully
+2025-07-21 19:51:47,953 - INFO - Session created for user: maa
+2025-07-21 19:51:47,954 - INFO - SECURITY_EVENT: LOGIN_SUCCESS - User: maa - Details: User logged in successfully
+2025-07-21 19:51:51,273 - INFO - Session created for user: maa

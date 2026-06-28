@@ -1,0 +1,43 @@
+@startuml Gesture_Recognition_System
+!theme plain
+title Gesture Recognition System Use Case Diagram
+
+actor "Hand Tracker" as HT
+actor "Gesture Recognizer" as GR
+actor "System" as S
+
+rectangle "Gesture Recognition System" {
+    usecase "Initialize Hand Detection" as UC1
+    usecase "Process Video Frame" as UC2
+    usecase "Detect Hand Landmarks" as UC3
+    usecase "Track Hand Movement" as UC4
+    usecase "Recognize Gestures" as UC5
+    usecase "Calculate Finger Positions" as UC6
+    usecase "Detect Finger Touching" as UC7
+    usecase "Map Gestures to Actions" as UC8
+    usecase "Provide Visual Feedback" as UC9
+    usecase "Smooth Gesture Data" as UC10
+    usecase "Store Gesture History" as UC11
+    usecase "Update Gesture Confidence" as UC12
+}
+
+HT --> UC1
+HT --> UC2
+HT --> UC3
+HT --> UC4
+GR --> UC5
+GR --> UC6
+GR --> UC7
+GR --> UC8
+GR --> UC9
+GR --> UC10
+GR --> UC11
+GR --> UC12
+S --> UC8
+UC2 --> UC3
+UC3 --> UC4
+UC4 --> UC5
+UC5 --> UC6
+UC6 --> UC7
+UC7 --> UC8
+@enduml 

@@ -1,0 +1,42 @@
+@startuml Settings_Management_System
+!theme plain
+title Settings Management System Use Case Diagram
+
+actor "User" as U
+actor "Settings Manager" as SM
+
+rectangle "Settings Management System" {
+    usecase "Access Settings Panel" as UC1
+    usecase "Configure Keyboard Settings" as UC2
+    usecase "Configure Mouse Settings" as UC3
+    usecase "Configure Gesture Settings" as UC4
+    usecase "Configure UI Settings" as UC5
+    usecase "Configure Accessibility Settings" as UC6
+    usecase "Configure Performance Settings" as UC7
+    usecase "Save Settings" as UC8
+    usecase "Load Settings" as UC9
+    usecase "Reset to Defaults" as UC10
+    usecase "Export Settings" as UC11
+    usecase "Import Settings" as UC12
+}
+
+U --> UC1
+UC1 --> UC2
+UC1 --> UC3
+UC1 --> UC4
+UC1 --> UC5
+UC1 --> UC6
+UC1 --> UC7
+UC2 --> UC8
+UC3 --> UC8
+UC4 --> UC8
+UC5 --> UC8
+UC6 --> UC8
+UC7 --> UC8
+UC1 --> UC9
+UC1 --> UC10
+UC1 --> UC11
+UC1 --> UC12
+SM --> UC8
+SM --> UC9
+@enduml 

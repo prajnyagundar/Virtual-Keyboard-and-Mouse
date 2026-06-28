@@ -1,0 +1,33 @@
+@startuml Dashboard_System
+!theme plain
+title Dashboard System Use Case Diagram
+
+actor "Authenticated User" as AU
+actor "Session Manager" as SM
+
+rectangle "Dashboard System" {
+    usecase "View User Statistics" as UC1
+    usecase "Start Virtual Keyboard" as UC2
+    usecase "Start Virtual Mouse" as UC3
+    usecase "Access Settings" as UC4
+    usecase "View Session Timer" as UC5
+    usecase "Access Security Monitor" as UC6
+    usecase "View Help Information" as UC7
+    usecase "Refresh Dashboard" as UC8
+    usecase "Start User Session" as UC9
+    usecase "End User Session" as UC10
+    usecase "Track Real-time Statistics" as UC11
+}
+
+AU --> UC1
+AU --> UC2
+AU --> UC3
+AU --> UC4
+AU --> UC5
+AU --> UC6
+AU --> UC7
+AU --> UC8
+SM --> UC9
+SM --> UC10
+SM --> UC11
+@enduml 
