@@ -39,9 +39,7 @@ A comprehensive hand gesture-based virtual keyboard and mouse control system wit
   - ✌️ Peace (Peace)
   - 👌 OK (OK)
   - 👆 Point (Select)
-  - 🤘 Rock On (Rock)
-  - 👋 Wave (Wave)
-  - 💖 Heart (Love)
+  
 - **Real-time gesture detection** with visual feedback
 - **Gesture history smoothing** for stable recognition
 - **Configurable detection confidence** levels
@@ -164,9 +162,7 @@ We welcome contributions! Please feel free to:
 - Improve documentation
 - Share your experience
 
-## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🙏 Acknowledgments
 
